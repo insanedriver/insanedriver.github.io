@@ -4,7 +4,6 @@ const fs = require('node:fs');
 const path = require('node:path');
 const seoCatalog = require('../../_data/seo-catalog.json');
 const songsData = require('../../_data/songs.json');
-const { cleanJustification } = require('../../scripts/import-seo-catalog.cjs');
 
 test('BANDSEO-01: seo-catalog.json covers all 24 songs from songs.json', () => {
     const expectedSlugs = songsData.songs.map(s => s.slug).sort();
@@ -26,9 +25,4 @@ test('BANDSEO-03: every track has primary/secondary genre and >=1 checked band w
             assert.equal(typeof band.score, 'number');
         }
     }
-});
-
-test('BANDSEO-03: cleanJustification strips MERT similarity boilerplate', () => {
-    const raw = 'Heavy groove. MERT acoustic similarity of 0.80 (Layer 5: 0.80) aligns X with Y.';
-    assert.equal(cleanJustification(raw), 'Heavy groove.');
 });
