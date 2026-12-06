@@ -1,461 +1,1196 @@
 {
   "endless-path": {
     "primaryGenre": "Progressive Metal",
-    "secondaryGenre": "Power Ballad",
+    "secondaryGenre": "Heavy Metal",
     "bands": [
       {
-        "name": "Dream Theater",
-        "era": "Groove/Prog",
-        "referenceTracks": "Pull Me Under, Another Day",
-        "score": 0.82,
-        "justification": "Progressive metal uniting an atmospheric intro, syncopated heavy riffs, and a memorable chorus."
+        "name": "Black Sabbath",
+        "genre": "Heavy Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Orchid",
+          "Solitude",
+          "Planet Caravan"
+        ]
       },
       {
-        "name": "Metallica",
-        "era": "Classic/Old-School",
-        "referenceTracks": "Nothing Else Matters, Sad But True",
-        "score": 0.74,
-        "justification": "Introspective acoustic arpeggios, sweeping dynamic build, and emotionally charged solo."
+        "name": "Tool",
+        "genre": "Progressive Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "Disposition",
+          "Right in Two",
+          "Parabol"
+        ]
+      },
+      {
+        "name": "Sepultura",
+        "genre": "Heavy Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "Kaiowas",
+          "Desperate Cry",
+          "Ratamahatta"
+        ]
+      },
+      {
+        "name": "Gojira",
+        "genre": "Progressive Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "Unicorn",
+          "The Shooting Star",
+          "L’Enfant sauvage"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "No End in Sight | Black Sabbath, Tool",
+      "url": "https://open.spotify.com/playlist/0WLPGSUhrVovTMehjZSk95"
+    }
   },
   "the-edge-of-life": {
     "primaryGenre": "Metalcore",
-    "secondaryGenre": "Post-Grunge",
+    "secondaryGenre": "Alternative Metal",
     "bands": [
       {
-        "name": "Killswitch Engage",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "The End of Heartache, My Curse",
-        "score": 0.81,
-        "justification": "Dense walls of guitar, modern melodic weight, and cathartic vocal delivery."
+        "name": "Avenged Sevenfold",
+        "genre": "Metalcore",
+        "rank": 4,
+        "referenceTracks": [
+          "Blinded in Chains",
+          "Unholy Confessions",
+          "Critical Acclaim"
+        ]
       },
       {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Metalingus, Isolation",
-        "score": 0.76,
-        "justification": "Heavy post-grunge groove, explosive drum dynamics, and high-intensity vocal lines."
+        "name": "Killswitch Engage",
+        "genre": "Metalcore",
+        "rank": 3,
+        "referenceTracks": [
+          "Numbered Days",
+          "A Bid Farewell",
+          "Fixation on the Darkness"
+        ]
+      },
+      {
+        "name": "All That Remains",
+        "genre": "Metalcore",
+        "rank": 2,
+        "referenceTracks": [
+          "Indictment",
+          "The Weak Willed",
+          "The Air That I Breathe"
+        ]
+      },
+      {
+        "name": "As I Lay Dying",
+        "genre": "Metalcore",
+        "rank": 1,
+        "referenceTracks": [
+          "Nothing Left",
+          "Bury Us All",
+          "An Ocean Between Us"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Life Before Your Eyes | Avenged Sevenfold, Killswitch Engage",
+      "url": "https://open.spotify.com/playlist/5N297l5iNTybV5Mife2R2B"
+    }
   },
   "firstly-my-breakfast": {
     "primaryGenre": "Hard Rock",
     "secondaryGenre": "Groove Metal",
     "bands": [
       {
-        "name": "Slash feat. Myles Kennedy",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "World on Fire, Anastasia",
-        "score": 0.82,
-        "justification": "High-octane hard rock with fiery pentatonic riffing, loose groove, and soaring vocals."
-      },
-      {
-        "name": "Pantera",
-        "era": "Groove/Prog",
-        "referenceTracks": "Cowboys from Hell, Walk",
-        "score": 0.74,
-        "justification": "Technical aggressive main riff, tight rhythm section, and high-octane shredding solo."
-      }
-    ]
-  },
-  "tide-of-fears": {
-    "primaryGenre": "Post-Grunge",
-    "secondaryGenre": "Heavy Metal",
-    "bands": [
-      {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Metalingus, Isolation",
-        "score": 0.83,
-        "justification": "Heavy post-grunge groove, explosive drum dynamics, and high-intensity vocal lines."
+        "name": "Disturbed",
+        "genre": "Groove Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Inside the Fire",
+          "Ten Thousand Fists",
+          "Liberate"
+        ]
       },
       {
         "name": "Stone Sour",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Absolute Zero, Through Glass",
-        "score": 0.78,
-        "justification": "Heavy alternative hard/metal riff with punchy groove and dense melodic chorus."
+        "genre": "Hard Rock",
+        "rank": 4,
+        "referenceTracks": [
+          "Get Inside",
+          "Orchids",
+          "Cardiff"
+        ]
+      },
+      {
+        "name": "Godsmack",
+        "genre": "Hard Rock",
+        "rank": 2,
+        "referenceTracks": [
+          "I Stand Alone",
+          "Make Me Believe",
+          "Changes"
+        ]
+      },
+      {
+        "name": "Lamb of God",
+        "genre": "Groove Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "Ashes of the Wake",
+          "In Your Words",
+          "Break You"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Swallowed Poison | Disturbed, Stone Sour",
+      "url": "https://open.spotify.com/playlist/1P30rlSQdgB2GbI4ItQrP8"
+    }
+  },
+  "tide-of-fears": {
+    "primaryGenre": "Alternative Metal",
+    "secondaryGenre": "Post-Grunge",
+    "bands": [
+      {
+        "name": "Soundgarden",
+        "genre": "Post-Grunge",
+        "rank": 2,
+        "referenceTracks": [
+          "Mailman",
+          "4th of July",
+          "Limo Wreck"
+        ]
+      },
+      {
+        "name": "Breaking Benjamin",
+        "genre": "Alternative Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "So Cold",
+          "Forget It",
+          "You Fight Me"
+        ]
+      },
+      {
+        "name": "Creed",
+        "genre": "Alternative Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Bullets",
+          "Torn",
+          "Beautiful"
+        ]
+      },
+      {
+        "name": "Chevelle",
+        "genre": "Alternative Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "Comfortable Liar",
+          "Grab Thy Hand",
+          "Forfeit"
+        ]
+      }
+    ],
+    "playlist": {
+      "name": "Against the Tide | Soundgarden, Breaking Benjamin",
+      "url": "https://open.spotify.com/playlist/7Mf4n6gFnZnjd3qMKrDbto"
+    }
   },
   "buried-thoughts": {
     "primaryGenre": "Heavy Metal",
     "secondaryGenre": "Metalcore",
     "bands": [
       {
-        "name": "Avenged Sevenfold",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Nightmare, Hail to the King",
-        "score": 0.82,
-        "justification": "Intense modern metal with heavy riffs, relentless drumming, and dramatic atmosphere."
+        "name": "Pantera",
+        "genre": "Heavy Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "10’s",
+          "Revolution Is My Name",
+          "I’m Broken"
+        ]
       },
       {
-        "name": "Metallica",
-        "era": "Classic/Old-School",
-        "referenceTracks": "Enter Sandman, Sad But True",
-        "score": 0.77,
-        "justification": "Hypnotic heavy main riff, massive drum groove, and punchy heavy metal production."
+        "name": "Machine Head",
+        "genre": "Heavy Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "Clenching the Fists of Dissent",
+          "Slanderous",
+          "Ten Ton Hammer"
+        ]
+      },
+      {
+        "name": "All That Remains",
+        "genre": "Metalcore",
+        "rank": 3,
+        "referenceTracks": [
+          "Indictment",
+          "The Air That I Breathe",
+          "The Weak Willed"
+        ]
+      },
+      {
+        "name": "As I Lay Dying",
+        "genre": "Metalcore",
+        "rank": 1,
+        "referenceTracks": [
+          "Nothing Left",
+          "Bury Us All",
+          "The Sound of Truth"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Cold Revenge | Pantera, Machine Head",
+      "url": "https://open.spotify.com/playlist/1wlMC3nyor2mpXJFRMTBW8"
+    }
   },
   "fallen-dreams": {
-    "primaryGenre": "Power Ballad",
-    "secondaryGenre": "Post-Grunge",
+    "primaryGenre": "Post-Grunge",
+    "secondaryGenre": "Alternative Metal",
     "bands": [
       {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Blackbird, Isolation",
-        "score": 0.81,
-        "justification": "Clean atmospheric build evolving into walls of guitar and deeply emotional melodic solos."
+        "name": "Soundgarden",
+        "genre": "Post-Grunge",
+        "rank": 2,
+        "referenceTracks": [
+          "Mailman",
+          "4th of July",
+          "Flower"
+        ]
       },
       {
         "name": "Creed",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "One Last Breath, Higher",
-        "score": 0.79,
-        "justification": "Clean melodic fingerpicking that swells into a dramatic power ballad on the edge."
+        "genre": "Alternative Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Bullets",
+          "Torn",
+          "Beautiful"
+        ]
+      },
+      {
+        "name": "Chevelle",
+        "genre": "Alternative Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "Wonder What's Next",
+          "Forfeit",
+          "Family System"
+        ]
+      },
+      {
+        "name": "Alter Bridge",
+        "genre": "Alternative Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "Coming Home",
+          "White Knuckles",
+          "One Day Remains"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Broken Wings, Rise Again | Soundgarden, Creed",
+      "url": "https://open.spotify.com/playlist/37ne1eMC0WUVYmHK9rqyue"
+    }
   },
   "change": {
     "primaryGenre": "Groove Metal",
     "secondaryGenre": "Post-Grunge",
     "bands": [
       {
-        "name": "Pantera",
-        "era": "Groove/Prog",
-        "referenceTracks": "Cowboys from Hell, Walk",
-        "score": 0.83,
-        "justification": "Technical aggressive main riff, tight rhythm section, and high-octane shredding solo."
+        "name": "Disturbed",
+        "genre": "Groove Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Inside the Fire",
+          "Ten Thousand Fists",
+          "Liberate"
+        ]
       },
       {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Isolation, Metalingus",
-        "score": 0.76,
-        "justification": "Fast, heavy alternative metal riffing that opens into an epic melodic chorus and technical solo."
+        "name": "Godsmack",
+        "genre": "Hard Rock",
+        "rank": 4,
+        "referenceTracks": [
+          "I Stand Alone",
+          "Make Me Believe",
+          "I Am"
+        ]
+      },
+      {
+        "name": "Lamb of God",
+        "genre": "Groove Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "Ashes of the Wake",
+          "In Your Words",
+          "Break You"
+        ]
+      },
+      {
+        "name": "Sevendust",
+        "genre": "Post-Grunge",
+        "rank": 3,
+        "referenceTracks": [
+          "Headtrip",
+          "Black",
+          "Home"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Face the Mirror | Disturbed, Godsmack",
+      "url": "https://open.spotify.com/playlist/7zzjyKQVaP8US44LFKxlgX"
+    }
   },
   "today-is-sunday": {
     "primaryGenre": "Heavy Metal",
     "secondaryGenre": "Groove Metal",
     "bands": [
       {
-        "name": "Black Sabbath",
-        "era": "Classic/Old-School",
-        "referenceTracks": "War Pigs, Heaven and Hell",
-        "score": 0.82,
-        "justification": "Dense, Sabbath-style mid-tempo riffs, punctuated drum fills, and dark heavy atmosphere."
+        "name": "Disturbed",
+        "genre": "Groove Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Inside the Fire",
+          "Liberate",
+          "Ten Thousand Fists"
+        ]
       },
       {
-        "name": "Black Label Society",
-        "era": "Groove/Prog",
-        "referenceTracks": "Suicide Messiah, Stillborn",
-        "score": 0.75,
-        "justification": "Sludgy, heavy modern Sabbath-inspired groove with saturated guitar tone."
+        "name": "Pantera",
+        "genre": "Heavy Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "10’s",
+          "Revolution Is My Name",
+          "I’m Broken"
+        ]
+      },
+      {
+        "name": "Machine Head",
+        "genre": "Heavy Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "Clenching the Fists of Dissent",
+          "Imperium",
+          "Slanderous"
+        ]
+      },
+      {
+        "name": "Testament",
+        "genre": "Heavy Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "The Evil Has Landed",
+          "More Than Meets the Eye",
+          "Brotherhood of the Snake"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Late for Work (It's Sunday!) | Disturbed, Pantera",
+      "url": "https://open.spotify.com/playlist/5fUueLNABFHc67pG67D0rA"
+    }
   },
   "faithless-breath": {
     "primaryGenre": "Heavy Metal",
     "secondaryGenre": "Metalcore",
     "bands": [
       {
-        "name": "Dio",
-        "era": "Classic/Old-School",
-        "referenceTracks": "Holy Diver, Rainbow in the Dark",
-        "score": 0.8,
-        "justification": "Heavy mid-tempo stomp, classic galloping riff, and powerful melodic vocals."
+        "name": "Pantera",
+        "genre": "Heavy Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "10’s",
+          "Revolution Is My Name",
+          "Floods"
+        ]
       },
       {
         "name": "Trivium",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "In Waves, Until the World Goes Cold",
-        "score": 0.77,
-        "justification": "Devastating syncopated riff, intense double-bass drumming, and interplay of weight and melody."
+        "genre": "Metalcore",
+        "rank": 3,
+        "referenceTracks": [
+          "Pull Harder on the Strings of Your Martyr",
+          "A Gunshot to the Head of Trepidation",
+          "Until the World Goes Cold"
+        ]
+      },
+      {
+        "name": "As I Lay Dying",
+        "genre": "Metalcore",
+        "rank": 1,
+        "referenceTracks": [
+          "Forsaken",
+          "The Sound of Truth",
+          "Nothing Left"
+        ]
+      },
+      {
+        "name": "Iced Earth",
+        "genre": "Heavy Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "I Died for You",
+          "Melancholy (Holy Martyr)",
+          "The Hunter"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Puppets & False Prophets | Pantera, Trivium",
+      "url": "https://open.spotify.com/playlist/0fWyFVChZpRwULvKt4rDbR"
+    }
   },
   "make-decisions": {
     "primaryGenre": "Hard Rock",
     "secondaryGenre": "Post-Grunge",
     "bands": [
       {
-        "name": "Shinedown",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Sound of Madness, Second Chance",
-        "score": 0.81,
-        "justification": "Heavy modern hard rock with a direct main riff, driving groove, and explosive vocals."
+        "name": "Soundgarden",
+        "genre": "Post-Grunge",
+        "rank": 3,
+        "referenceTracks": [
+          "Mailman",
+          "Like Suicide",
+          "4th of July"
+        ]
       },
       {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Metalingus, Isolation",
-        "score": 0.76,
-        "justification": "Heavy post-grunge groove, explosive drum dynamics, and high-intensity vocal lines."
+        "name": "Stone Sour",
+        "genre": "Hard Rock",
+        "rank": 2,
+        "referenceTracks": [
+          "Get Inside",
+          "Orchids",
+          "Cardiff"
+        ]
+      },
+      {
+        "name": "Godsmack",
+        "genre": "Hard Rock",
+        "rank": 1,
+        "referenceTracks": [
+          "I Stand Alone",
+          "I Am",
+          "Make Me Believe"
+        ]
+      },
+      {
+        "name": "Sevendust",
+        "genre": "Post-Grunge",
+        "rank": 4,
+        "referenceTracks": [
+          "Headtrip",
+          "Black",
+          "Waffle"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Break Your Chains | Soundgarden, Stone Sour",
+      "url": "https://open.spotify.com/playlist/5wMk8BQZCisA2gUZ1vodHT"
+    }
   },
   "tears-of-blood": {
-    "primaryGenre": "Power Ballad",
-    "secondaryGenre": "Hard Rock",
+    "primaryGenre": "Hard Rock",
+    "secondaryGenre": "Heavy Metal",
     "bands": [
       {
-        "name": "Scorpions",
-        "era": "Classic/Old-School",
-        "referenceTracks": "Still Loving You, Rock You Like a Hurricane",
-        "score": 0.83,
-        "justification": "Classic power ballad with dramatic clean guitar and intense chorus about distant passion."
+        "name": "Pantera",
+        "genre": "Heavy Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "I’m Broken",
+          "5 Minutes Alone",
+          "Floods"
+        ]
+      },
+      {
+        "name": "Ghost",
+        "genre": "Heavy Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "Life Eternal",
+          "Mummy Dust",
+          "Darkness at the Heart of My Love"
+        ]
+      },
+      {
+        "name": "Testament",
+        "genre": "Heavy Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "The Legacy",
+          "Into the Pit",
+          "The Preacher"
+        ]
       },
       {
         "name": "Black Label Society",
-        "era": "Groove/Prog",
-        "referenceTracks": "In This River, Suicide Messiah",
-        "score": 0.8,
-        "justification": "Emotive introspective ballad driven by rich harmony and a soulful, feeling-laden guitar solo."
+        "genre": "Heavy Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Rust",
+          "In This River",
+          "Bleed for Me"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Forbidden Love | Pantera, Ghost",
+      "url": "https://open.spotify.com/playlist/7rvVcHJIjQENIVtmEMxoaM"
+    }
   },
   "back-to-1994": {
-    "primaryGenre": "Power Ballad",
+    "primaryGenre": "Post-Grunge",
     "secondaryGenre": "Progressive Metal",
     "bands": [
       {
-        "name": "Dream Theater",
-        "era": "Groove/Prog",
-        "referenceTracks": "Another Day, Pull Me Under",
-        "score": 0.79,
-        "justification": "Sophisticated progressive ballad with emotive arrangement, clean vocal melody, and virtuosic solo."
+        "name": "Pearl Jam",
+        "genre": "Post-Grunge",
+        "rank": 4,
+        "referenceTracks": [
+          "Just Breathe",
+          "Off He Goes",
+          "Wishlist"
+        ]
       },
       {
-        "name": "Metallica",
-        "era": "Classic/Old-School",
-        "referenceTracks": "Nothing Else Matters, Sad But True",
-        "score": 0.79,
-        "justification": "Introspective acoustic arpeggios, sweeping dynamic build, and emotionally charged solo."
+        "name": "Opeth",
+        "genre": "Progressive Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "Patterns in the Ivy",
+          "Coil",
+          "To Rid the Disease"
+        ]
+      },
+      {
+        "name": "Porcupine Tree",
+        "genre": "Progressive Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "My Ashes",
+          "Sentimental",
+          "Arriving Somewhere but Not Here"
+        ]
+      },
+      {
+        "name": "Gojira",
+        "genre": "Progressive Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Unicorn",
+          "The Shooting Star",
+          "Amazonia"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Rewind to the 90s | Pearl Jam, Opeth",
+      "url": "https://open.spotify.com/playlist/78bM3EYTQYJgoxIn9ccxB1"
+    }
   },
   "faceless-demons": {
     "primaryGenre": "Metalcore",
     "secondaryGenre": "Groove Metal",
     "bands": [
       {
-        "name": "Killswitch Engage",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "My Curse, The End of Heartache",
-        "score": 0.83,
-        "justification": "Melodic metalcore pairing heavy verse riffing with a soaring, emotive clean chorus."
+        "name": "Bullet for My Valentine",
+        "genre": "Metalcore",
+        "rank": 3,
+        "referenceTracks": [
+          "4 Words (to Choke Upon)",
+          "Waking the Demon",
+          "Tears Don’t Fall"
+        ]
       },
       {
-        "name": "Lamb of God",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Redneck, Laid to Rest",
-        "score": 0.75,
-        "justification": "High-energy modern groove-thrash with biting riffs and explosive drumming."
+        "name": "Trivium",
+        "genre": "Metalcore",
+        "rank": 1,
+        "referenceTracks": [
+          "Pull Harder on the Strings of Your Martyr",
+          "Dying in Your Arms",
+          "A Gunshot to the Head of Trepidation"
+        ]
+      },
+      {
+        "name": "All That Remains",
+        "genre": "Metalcore",
+        "rank": 4,
+        "referenceTracks": [
+          "We Stand",
+          "Empty Inside",
+          "It Dwells in Me"
+        ]
+      },
+      {
+        "name": "As I Lay Dying",
+        "genre": "Metalcore",
+        "rank": 2,
+        "referenceTracks": [
+          "The Sound of Truth",
+          "Forsaken",
+          "Empty Hearts"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Silence the Haters | Bullet for My Valentine, Trivium",
+      "url": "https://open.spotify.com/playlist/7IWXEiMHut342wZ1V5vfTI"
+    }
   },
   "keep-away": {
-    "primaryGenre": "Post-Grunge",
+    "primaryGenre": "Alternative Metal",
     "secondaryGenre": "Metalcore",
     "bands": [
       {
-        "name": "Breaking Benjamin",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "The Diary of Jane, Breath",
-        "score": 0.83,
-        "justification": "Drop-tuned guitars, post-grunge melodic urgency, and an immediate dramatic chorus."
+        "name": "Killswitch Engage",
+        "genre": "Metalcore",
+        "rank": 2,
+        "referenceTracks": [
+          "Reject Yourself",
+          "For You",
+          "This Fire"
+        ]
+      },
+      {
+        "name": "Trivium",
+        "genre": "Metalcore",
+        "rank": 1,
+        "referenceTracks": [
+          "Pull Harder on the Strings of Your Martyr",
+          "Declaration",
+          "Dying in Your Arms"
+        ]
       },
       {
         "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Metalingus, Isolation",
-        "score": 0.81,
-        "justification": "Heavy post-grunge groove, explosive drum dynamics, and high-intensity vocal lines."
+        "genre": "Alternative Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "White Knuckles",
+          "One Day Remains",
+          "Coming Home"
+        ]
+      },
+      {
+        "name": "As I Lay Dying",
+        "genre": "Metalcore",
+        "rank": 3,
+        "referenceTracks": [
+          "Forsaken",
+          "The Sound of Truth",
+          "The Darkest Nights"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Hold On Through the Dark | Killswitch Engage, Trivium",
+      "url": "https://open.spotify.com/playlist/09iI4l5XW81lePmZHus4ek"
+    }
   },
   "silicon-fortress": {
     "primaryGenre": "Groove Metal",
-    "secondaryGenre": "Post-Grunge",
+    "secondaryGenre": "Alternative Metal",
     "bands": [
       {
-        "name": "Pantera",
-        "era": "Groove/Prog",
-        "referenceTracks": "Cowboys from Hell, Walk",
-        "score": 0.8,
-        "justification": "Technical aggressive main riff, tight rhythm section, and high-octane shredding solo."
+        "name": "Slipknot",
+        "genre": "Groove Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Dead Memories",
+          "My Plague",
+          "Sulfur"
+        ]
+      },
+      {
+        "name": "Creed",
+        "genre": "Alternative Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "Bullets",
+          "Beautiful",
+          "What If"
+        ]
+      },
+      {
+        "name": "Chevelle",
+        "genre": "Alternative Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "Forfeit",
+          "Family System",
+          "Wonder What's Next"
+        ]
       },
       {
         "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Isolation, Metalingus",
-        "score": 0.76,
-        "justification": "Fast, heavy alternative metal riffing that opens into an epic melodic chorus and technical solo."
+        "genre": "Alternative Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "Coming Home",
+          "White Knuckles",
+          "One Day Remains"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Trapped Behind the Screen | Slipknot, Creed",
+      "url": "https://open.spotify.com/playlist/7AtPMuxRqXwp6Sjgt6yJqf"
+    }
   },
   "age-of-lies": {
     "primaryGenre": "Groove Metal",
     "secondaryGenre": "Heavy Metal",
     "bands": [
       {
-        "name": "Avenged Sevenfold",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Nightmare, Hail to the King",
-        "score": 0.76,
-        "justification": "Intense modern metal with heavy riffs, relentless drumming, and dramatic atmosphere."
+        "name": "Slipknot",
+        "genre": "Groove Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Dead Memories",
+          "My Plague",
+          "Before I Forget"
+        ]
+      },
+      {
+        "name": "Ghost",
+        "genre": "Heavy Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "Year Zero",
+          "Rats"
+        ]
+      },
+      {
+        "name": "Iced Earth",
+        "genre": "Heavy Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "I Died for You",
+          "The Hunter",
+          "Melancholy (Holy Martyr)"
+        ]
+      },
+      {
+        "name": "Savatage",
+        "genre": "Heavy Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "Beyond the Doors of the Dark",
+          "Symmetry",
+          "Edge of Thorns"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Question Everything | Slipknot, Ghost",
+      "url": "https://open.spotify.com/playlist/4KdSNAW5iCA0B5vtQYN5JY"
+    }
   },
   "insane-driver": {
     "primaryGenre": "Hard Rock",
     "secondaryGenre": "Heavy Metal",
     "bands": [
       {
-        "name": "Ozzy Osbourne",
-        "era": "Classic/Old-School",
-        "referenceTracks": "Crazy Train, No More Tears",
-        "score": 0.81,
-        "justification": "Iconic driving main riff, pulsing rhythm section, and technical neoclassical solo."
+        "name": "Machine Head",
+        "genre": "Heavy Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "Beautiful Mourning",
+          "Wolves",
+          "Now I Lay Thee Down"
+        ]
       },
       {
-        "name": "Shinedown",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Sound of Madness, Second Chance",
-        "score": 0.78,
-        "justification": "Heavy modern hard rock with a direct main riff, driving groove, and explosive vocals."
+        "name": "Testament",
+        "genre": "Heavy Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "The Evil Has Landed",
+          "More Than Meets the Eye",
+          "The Legacy"
+        ]
+      },
+      {
+        "name": "Halestorm",
+        "genre": "Hard Rock",
+        "rank": 4,
+        "referenceTracks": [
+          "Love Bites (So Do I)",
+          "Freak Like Me",
+          "Rock Show"
+        ]
+      },
+      {
+        "name": "Adrenaline Mob",
+        "genre": "Heavy Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "The Mob Rules",
+          "Rebel Yell",
+          "Mob Is Back"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Join the Insane Ride | Machine Head, Testament",
+      "url": "https://open.spotify.com/playlist/4xHaxld8tWIPRxI96G0lGb"
+    }
   },
   "desperate-prayer": {
     "primaryGenre": "Heavy Metal",
     "secondaryGenre": "Metalcore",
     "bands": [
       {
-        "name": "Iron Maiden",
-        "era": "Classic/Old-School",
-        "referenceTracks": "The Trooper, Wasted Years",
-        "score": 0.79,
-        "justification": "High-speed twin-guitar harmonies, galloping bassline, and relentless intensity."
+        "name": "Bullet for My Valentine",
+        "genre": "Metalcore",
+        "rank": 4,
+        "referenceTracks": [
+          "Cries in Vain",
+          "Hearts Burst Into Fire",
+          "Tears Don’t Fall"
+        ]
+      },
+      {
+        "name": "Killswitch Engage",
+        "genre": "Metalcore",
+        "rank": 1,
+        "referenceTracks": [
+          "Breathe Life",
+          "Take This Oath",
+          "Reject Yourself"
+        ]
       },
       {
         "name": "Trivium",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "In Waves, Until the World Goes Cold",
-        "score": 0.75,
-        "justification": "Devastating syncopated riff, intense double-bass drumming, and interplay of weight and melody."
-      }
-    ]
-  },
-  "ghosts": {
-    "primaryGenre": "Post-Grunge",
-    "secondaryGenre": "Heavy Metal",
-    "bands": [
-      {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Metalingus, Isolation",
-        "score": 0.81,
-        "justification": "Heavy post-grunge groove, explosive drum dynamics, and high-intensity vocal lines."
+        "genre": "Metalcore",
+        "rank": 2,
+        "referenceTracks": [
+          "Pull Harder on the Strings of Your Martyr",
+          "Departure",
+          "Declaration"
+        ]
       },
       {
-        "name": "Three Days Grace",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Animal I Have Become, Never Too Late",
-        "score": 0.79,
-        "justification": "Drop-D bass and guitar groove addressing inner conflict with a driving chorus."
+        "name": "As I Lay Dying",
+        "genre": "Metalcore",
+        "rank": 3,
+        "referenceTracks": [
+          "Meaning in Tragedy",
+          "An Ocean Between Us",
+          "The Darkest Nights"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Last Prayer at 30,000 Feet | Bullet for My Valentine, Killswitch Engage",
+      "url": "https://open.spotify.com/playlist/2ikw0O9wNqE31tnfltshH1"
+    }
+  },
+  "ghosts": {
+    "primaryGenre": "Alternative Metal",
+    "secondaryGenre": "Post-Grunge",
+    "bands": [
+      {
+        "name": "Alice in Chains",
+        "genre": "Post-Grunge",
+        "rank": 2,
+        "referenceTracks": [
+          "Bleed the Freak",
+          "Sludge Factory",
+          "Them Bones"
+        ]
+      },
+      {
+        "name": "Breaking Benjamin",
+        "genre": "Alternative Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "You",
+          "The Diary of Jane",
+          "Unknown Soldier"
+        ]
+      },
+      {
+        "name": "Chevelle",
+        "genre": "Alternative Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "Saferwaters",
+          "The Red",
+          "Get Some"
+        ]
+      },
+      {
+        "name": "Tremonti",
+        "genre": "Post-Grunge",
+        "rank": 1,
+        "referenceTracks": [
+          "Fall Again",
+          "Doesn’t Matter",
+          "The Things I’ve Seen"
+        ]
+      }
+    ],
+    "playlist": {
+      "name": "Energy Vampires | Alice in Chains, Breaking Benjamin",
+      "url": "https://open.spotify.com/playlist/3rW4jsBodLsr7nn9O3LMCz"
+    }
   },
   "imagined-realities": {
     "primaryGenre": "Progressive Metal",
     "secondaryGenre": "Groove Metal",
     "bands": [
       {
+        "name": "Disturbed",
+        "genre": "Groove Metal",
+        "rank": 2,
+        "referenceTracks": [
+          "Liberate",
+          "Inside the Fire",
+          "I’m Alive"
+        ]
+      },
+      {
         "name": "Dream Theater",
-        "era": "Groove/Prog",
-        "referenceTracks": "Pull Me Under, Another Day",
-        "score": 0.79,
-        "justification": "Progressive metal uniting an atmospheric intro, syncopated heavy riffs, and a memorable chorus."
+        "genre": "Progressive Metal",
+        "rank": 4,
+        "referenceTracks": [
+          "Panic Attack",
+          "Constant Motion",
+          "Forsaken"
+        ]
+      },
+      {
+        "name": "Symphony X",
+        "genre": "Progressive Metal",
+        "rank": 3,
+        "referenceTracks": [
+          "Domination",
+          "Revelation (Divus Pennae ex Tragoedia)",
+          "Eve of Seduction"
+        ]
+      },
+      {
+        "name": "Nevermore",
+        "genre": "Progressive Metal",
+        "rank": 1,
+        "referenceTracks": [
+          "Sentient 6",
+          "My Acid Words",
+          "Sell My Heart for Stones"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Money, Borders & Other Fictions | Disturbed, Dream Theater",
+      "url": "https://open.spotify.com/playlist/6CUgIjfi3STxXS413E4R7m"
+    }
   },
   "invisible-chains": {
     "primaryGenre": "Metalcore",
     "secondaryGenre": "Post-Grunge",
     "bands": [
       {
-        "name": "All That Remains",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Two Weeks, This Calling",
-        "score": 0.82,
-        "justification": "Twin melodic guitars, heavy modern metal verse, and an unmistakable hook-driven chorus."
-      }
-    ]
-  },
-  "distant-hearts": {
-    "primaryGenre": "Power Ballad",
-    "secondaryGenre": "Post-Grunge",
-    "bands": [
-      {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Blackbird, Metalingus",
-        "score": 0.81,
-        "justification": "Clean atmospheric build evolving into walls of guitar and deeply emotional melodic solos."
+        "name": "Killswitch Engage",
+        "genre": "Metalcore",
+        "rank": 3,
+        "referenceTracks": [
+          "Eye of the Storm",
+          "A Bid Farewell",
+          "Breathe Life"
+        ]
       },
       {
-        "name": "Iced Earth",
-        "era": "Groove/Prog",
-        "referenceTracks": "Watching Over Me, Melancholy (Holy Martyr)",
-        "score": 0.78,
-        "justification": "Crescendoing melodic power ballad about loss and memory with strong chorus and twin leads."
+        "name": "Trivium",
+        "genre": "Metalcore",
+        "rank": 4,
+        "referenceTracks": [
+          "Departure",
+          "Declaration",
+          "Pull Harder on the Strings of Your Martyr"
+        ]
+      },
+      {
+        "name": "All That Remains",
+        "genre": "Metalcore",
+        "rank": 2,
+        "referenceTracks": [
+          "Two Weeks",
+          "This Darkened Heart",
+          "Days Without"
+        ]
+      },
+      {
+        "name": "As I Lay Dying",
+        "genre": "Metalcore",
+        "rank": 1,
+        "referenceTracks": [
+          "An Ocean Between Us",
+          "Confined",
+          "Meaning in Tragedy"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Escape the Control | Killswitch Engage, Trivium",
+      "url": "https://open.spotify.com/playlist/6W7DTsy2ErWnzdDZvQxY8v"
+    }
+  },
+  "distant-hearts": {
+    "primaryGenre": "Post-Grunge",
+    "secondaryGenre": "Hard Rock",
+    "bands": [
+      {
+        "name": "Scorpions",
+        "genre": "Hard Rock",
+        "rank": 1,
+        "referenceTracks": [
+          "Send Me an Angel",
+          "Humanity"
+        ]
+      },
+      {
+        "name": "Shinedown",
+        "genre": "Hard Rock",
+        "rank": 4,
+        "referenceTracks": [
+          "What a Shame",
+          "Second Chance",
+          "The Crow & the Butterfly"
+        ]
+      },
+      {
+        "name": "Halestorm",
+        "genre": "Hard Rock",
+        "rank": 3,
+        "referenceTracks": [
+          "I'm Not an Angel",
+          "Bet U Wish U Had Me Back",
+          "Rock Show"
+        ]
+      },
+      {
+        "name": "Tremonti",
+        "genre": "Post-Grunge",
+        "rank": 2,
+        "referenceTracks": [
+          "The Things I’ve Seen",
+          "Fall Again",
+          "New Way Out"
+        ]
+      }
+    ],
+    "playlist": {
+      "name": "Miles Apart | Scorpions, Shinedown",
+      "url": "https://open.spotify.com/playlist/0FCqY4B91XoOMhvcBdAyBl"
+    }
   },
   "the-sun-will-rise": {
     "primaryGenre": "Post-Grunge",
     "secondaryGenre": "Hard Rock",
     "bands": [
       {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Metalingus, Isolation",
-        "score": 0.83,
-        "justification": "Heavy post-grunge groove, explosive drum dynamics, and high-intensity vocal lines."
+        "name": "Pearl Jam",
+        "genre": "Post-Grunge",
+        "rank": 1,
+        "referenceTracks": [
+          "Just Breathe",
+          "Off He Goes",
+          "Wishlist"
+        ]
       },
       {
-        "name": "Shinedown",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Sound of Madness, Second Chance",
-        "score": 0.73,
-        "justification": "Heavy modern hard rock with a direct main riff, driving groove, and explosive vocals."
+        "name": "Stone Temple Pilots",
+        "genre": "Post-Grunge",
+        "rank": 3,
+        "referenceTracks": [
+          "Atlanta",
+          "Creep",
+          "Pretty Penny"
+        ]
+      },
+      {
+        "name": "Godsmack",
+        "genre": "Hard Rock",
+        "rank": 4,
+        "referenceTracks": [
+          "Serenity",
+          "Moon Baby"
+        ]
+      },
+      {
+        "name": "Halestorm",
+        "genre": "Hard Rock",
+        "rank": 2,
+        "referenceTracks": [
+          "Break In",
+          "Familiar Taste of Poison",
+          "Get Lucky"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Let the Light Back In | Pearl Jam, Stone Temple Pilots",
+      "url": "https://open.spotify.com/playlist/7q0Gu6tddk8TXvP36yEMTr"
+    }
   },
   "waiting-for-you": {
-    "primaryGenre": "Power Ballad",
-    "secondaryGenre": "Post-Grunge",
+    "primaryGenre": "Post-Grunge",
+    "secondaryGenre": "Hard Rock",
     "bands": [
       {
-        "name": "Alter Bridge",
-        "era": "Modern/Post-Grunge",
-        "referenceTracks": "Blackbird, Metalingus",
-        "score": 0.82,
-        "justification": "Clean atmospheric build evolving into walls of guitar and deeply emotional melodic solos."
+        "name": "Pearl Jam",
+        "genre": "Post-Grunge",
+        "rank": 1,
+        "referenceTracks": [
+          "Just Breathe",
+          "Off He Goes",
+          "Wishlist"
+        ]
       },
       {
-        "name": "Black Label Society",
-        "era": "Groove/Prog",
-        "referenceTracks": "In This River, Suicide Messiah",
-        "score": 0.78,
-        "justification": "Emotive introspective ballad driven by rich harmony and a soulful, feeling-laden guitar solo."
+        "name": "Scorpions",
+        "genre": "Hard Rock",
+        "rank": 3,
+        "referenceTracks": [
+          "Always Somewhere"
+        ]
+      },
+      {
+        "name": "Godsmack",
+        "genre": "Hard Rock",
+        "rank": 4,
+        "referenceTracks": [
+          "Serenity",
+          "Moon Baby"
+        ]
+      },
+      {
+        "name": "Halestorm",
+        "genre": "Hard Rock",
+        "rank": 2,
+        "referenceTracks": [
+          "Break In",
+          "Familiar Taste of Poison",
+          "Get Lucky"
+        ]
       }
-    ]
+    ],
+    "playlist": {
+      "name": "Never Too Late | Pearl Jam, Scorpions",
+      "url": "https://open.spotify.com/playlist/6njdWMhAc9hV2gbfPnT5mL"
+    }
   }
 }

@@ -137,17 +137,17 @@ Source: `classifier-agent/docs/prd/site-similar-bands-and-playlists.md`, amended
 | SBP-05 | Import | Execute | Implementing |
 | SBP-06 | Import | Execute | Implementing |
 | SBP-07 | Import | Execute | Implementing |
-| SBP-08 | Song page | Tasks | Pending |
-| SBP-09 | Song page | Tasks | Pending |
+| SBP-08 | Song page | Execute | Implementing |
+| SBP-09 | Song page | Execute | Implementing |
 | SBP-10 | Song page | Tasks | Pending |
 | SBP-11 | Song page | Tasks | Pending |
 | SBP-12 | Song page | Tasks | Pending |
 | SBP-13 | Song page | Tasks | Pending |
-| SBP-14 | SEO and albums | Tasks | Pending |
-| SBP-15 | SEO and albums | Tasks | Pending |
-| SBP-16 | SEO and albums | Tasks | Pending |
-| SBP-17 | SEO and albums | Tasks | Pending |
-| SBP-18 | SEO and albums | Tasks | Pending |
+| SBP-14 | SEO and albums | Execute | Implementing |
+| SBP-15 | SEO and albums | Execute | Implementing |
+| SBP-16 | SEO and albums | Execute | Implementing |
+| SBP-17 | SEO and albums | Execute | Implementing |
+| SBP-18 | SEO and albums | Execute | Implementing |
 
 **Coverage:** 18 total.
 

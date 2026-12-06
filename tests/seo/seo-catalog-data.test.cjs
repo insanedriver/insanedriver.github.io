@@ -11,18 +11,18 @@ test('BANDSEO-01: seo-catalog.json covers all 24 songs from songs.json', () => {
     assert.deepEqual(actualSlugs, expectedSlugs);
 });
 
-test('BANDSEO-03: every track has primary/secondary genre and >=1 checked band with clean editorial justification', () => {
+test('SBP-01: every song has two genres, 4 bands with genre, rank and 1-3 reference tracks, and its playlist', () => {
     for (const [slug, entry] of Object.entries(seoCatalog)) {
         assert.ok(entry.primaryGenre, `${slug} missing primaryGenre`);
         assert.ok(entry.secondaryGenre, `${slug} missing secondaryGenre`);
-        assert.ok(Array.isArray(entry.bands) && entry.bands.length >= 1, `${slug} needs >=1 checked band`);
+        assert.equal(entry.bands.length, 4, `${slug} needs 4 bands`);
         for (const band of entry.bands) {
-            assert.ok(band.name, `${slug} band missing name`);
-            assert.ok(band.referenceTracks, `${slug}/${band.name} missing referenceTracks`);
-            assert.ok(band.justification, `${slug}/${band.name} missing justification`);
-            assert.ok(!/MERT acoustic similarity/i.test(band.justification), `${slug}/${band.name} leaked MERT jargon`);
-            assert.ok(!/Layer 5|Layer 23/i.test(band.justification), `${slug}/${band.name} leaked layer numbers`);
-            assert.equal(typeof band.score, 'number');
+            assert.ok(band.name && band.genre, `${slug} band missing name or genre`);
+            assert.ok(Number.isInteger(band.rank) && band.rank >= 1 && band.rank <= 4, `${slug}/${band.name} rank`);
+            assert.ok(band.referenceTracks.length >= 1 && band.referenceTracks.length <= 3, `${slug}/${band.name} reference tracks`);
+            assert.ok(!('justification' in band) && !('score' in band), `${slug}/${band.name} keeps removed fields`);
         }
+        assert.match(entry.playlist.url, /^https:\/\/open\.spotify\.com\/playlist\/[A-Za-z0-9]{22}$/, `${slug} playlist url`);
+        assert.ok(entry.playlist.name, `${slug} missing playlist name`);
     }
 });

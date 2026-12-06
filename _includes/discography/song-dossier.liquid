@@ -18,9 +18,9 @@
             <li class="song-similar-item">
                 <div class="song-similar-head">
                     <strong class="song-similar-band">{{ band.name | escape }}</strong>
-                    <span class="song-similar-refs">Reference tracks: {{ band.referenceTracks | escape }}</span>
+                    <span class="song-similar-genre">{{ band.genre | escape }}</span>
                 </div>
-                <p class="song-similar-why">{{ band.justification | escape }}</p>
+                <p class="song-similar-refs">Reference tracks: {{ band.referenceTracks | join: ', ' | escape }}</p>
             </li>
             {% endfor %}
         </ul>
