@@ -55,6 +55,12 @@ test.describe('SBP: song and album similar-band SEO', () => {
     await expect(dna.locator('.song-similar-refs').nth(1)).toHaveText('Reference tracks: Year Zero, Rats');
   });
 
+  test('SBP-09 edge: a band with a single published reference track shows only that track, without a separator', async ({ page }) => {
+    await page.goto('/discography/waiting-for-you/');
+    const scorpions = page.locator('[data-song-sonic-dna] .song-similar-item', { hasText: 'Scorpions' });
+    await expect(scorpions.locator('.song-similar-refs')).toHaveText('Reference tracks: Always Somewhere');
+  });
+
   test('stack layout: SBP-13 instrumental song renders the bands and Sonic DNA', async ({ page }) => {
     await page.goto('/discography/insane-driver/endless-path/');
     await expect(page.locator('.song-page:not(.song-page--bento)')).toHaveCount(1);

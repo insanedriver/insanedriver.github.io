@@ -133,3 +133,16 @@ test('SBP-06: two runs over the same sources write byte-identical files', () => 
         assert.deepEqual(JSON.parse(first), buildSeoCatalog(sources()));
     });
 });
+
+test('SBP-07: nothing the site build loads refers to the classifier-agent repository', () => {
+    const root = path.join(__dirname, '../..');
+    const files = [
+        ...['lib', '_data'].flatMap(dir => fs.readdirSync(path.join(root, dir)).filter(f => f.endsWith('.js')).map(f => path.join(dir, f))),
+        '.eleventy.js',
+        'package.json',
+    ];
+    assert.ok(files.length > 3);
+    for (const file of files) {
+        assert.ok(!/classifier-agent/.test(fs.readFileSync(path.join(root, file), 'utf8')), `${file} reads classifier-agent`);
+    }
+});
