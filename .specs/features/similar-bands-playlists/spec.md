@@ -8,9 +8,9 @@ Source: `classifier-agent/docs/prd/site-similar-bands-and-playlists.md`, amended
 
 ## Goals
 
-- [ ] All 24 song pages show the new classification (4 bands) and link to their own playlist.
-- [ ] The album pages show bands aggregated from the new classification.
-- [ ] `npm test` passes with the old expectations updated.
+- [x] All 24 song pages show the new classification (4 bands) and link to their own playlist.
+- [x] The album pages show bands aggregated from the new classification.
+- [x] `npm test` passes with the old expectations updated.
 
 ## Out of Scope
 
@@ -130,24 +130,24 @@ Source: `classifier-agent/docs/prd/site-similar-bands-and-playlists.md`, amended
 
 | Requirement ID | Story | Phase | Status |
 | --- | --- | --- | --- |
-| SBP-01 | Import | Execute | Implementing |
-| SBP-02 | Import | Execute | Implementing |
-| SBP-03 | Import | Execute | Implementing |
-| SBP-04 | Import | Execute | Implementing |
-| SBP-05 | Import | Execute | Implementing |
-| SBP-06 | Import | Execute | Implementing |
-| SBP-07 | Import | Execute | Implementing |
-| SBP-08 | Song page | Execute | Implementing |
-| SBP-09 | Song page | Execute | Implementing |
-| SBP-10 | Song page | Execute | Implementing |
-| SBP-11 | Song page | Execute | Implementing |
-| SBP-12 | Song page | Execute | Implementing |
-| SBP-13 | Song page | Execute | Implementing |
-| SBP-14 | SEO and albums | Execute | Implementing |
-| SBP-15 | SEO and albums | Execute | Implementing |
-| SBP-16 | SEO and albums | Execute | Implementing |
-| SBP-17 | SEO and albums | Execute | Implementing |
-| SBP-18 | SEO and albums | Execute | Implementing |
+| SBP-01 | Import | Execute | Verified |
+| SBP-02 | Import | Execute | Verified |
+| SBP-03 | Import | Execute | Verified |
+| SBP-04 | Import | Execute | Verified |
+| SBP-05 | Import | Execute | Verified |
+| SBP-06 | Import | Execute | Verified |
+| SBP-07 | Import | Execute | Verified |
+| SBP-08 | Song page | Execute | Verified |
+| SBP-09 | Song page | Execute | Verified |
+| SBP-10 | Song page | Execute | Verified |
+| SBP-11 | Song page | Execute | Verified |
+| SBP-12 | Song page | Execute | Verified |
+| SBP-13 | Song page | Execute | Verified |
+| SBP-14 | SEO and albums | Execute | Verified |
+| SBP-15 | SEO and albums | Execute | Verified |
+| SBP-16 | SEO and albums | Execute | Verified |
+| SBP-17 | SEO and albums | Execute | Verified |
+| SBP-18 | SEO and albums | Execute | Verified |
 
 **Coverage:** 18 total.
 
@@ -155,6 +155,6 @@ Source: `classifier-agent/docs/prd/site-similar-bands-and-playlists.md`, amended
 
 ## Success Criteria
 
-- [ ] 24 song pages show the new bands and their own playlist link.
-- [ ] 3 album pages show the newly aggregated bands.
-- [ ] `npm test` exits 0.
+- [x] 24 song pages show the new bands and their own playlist link.
+- [x] 3 album pages show the newly aggregated bands.
+- [x] `npm test` exits 0.
