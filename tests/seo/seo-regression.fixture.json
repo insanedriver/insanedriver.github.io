@@ -28,5 +28,103 @@
   "singleDescriptions": {
     "waiting-for-you": "Waiting for You is a song about resilience, about refusing to break while time slips away. For fans of Pearl Jam, Scorpions, Godsmack and Halestorm.",
     "the-sun-will-rise": "The Sun Will Rise carries a hopeful message: whatever adversity comes, things will turn… For fans of Pearl Jam, Stone Temple Pilots, Godsmack and Halestorm."
+  },
+  "playlists": {
+    "endless-path": {
+      "name": "No End in Sight | Black Sabbath, Tool",
+      "url": "https://open.spotify.com/playlist/0WLPGSUhrVovTMehjZSk95"
+    },
+    "the-edge-of-life": {
+      "name": "Life Before Your Eyes | Avenged Sevenfold, Killswitch Engage",
+      "url": "https://open.spotify.com/playlist/5N297l5iNTybV5Mife2R2B"
+    },
+    "firstly-my-breakfast": {
+      "name": "Swallowed Poison | Disturbed, Stone Sour",
+      "url": "https://open.spotify.com/playlist/1P30rlSQdgB2GbI4ItQrP8"
+    },
+    "tide-of-fears": {
+      "name": "Against the Tide | Soundgarden, Breaking Benjamin",
+      "url": "https://open.spotify.com/playlist/7Mf4n6gFnZnjd3qMKrDbto"
+    },
+    "buried-thoughts": {
+      "name": "Cold Revenge | Pantera, Machine Head",
+      "url": "https://open.spotify.com/playlist/1wlMC3nyor2mpXJFRMTBW8"
+    },
+    "fallen-dreams": {
+      "name": "Broken Wings, Rise Again | Soundgarden, Creed",
+      "url": "https://open.spotify.com/playlist/37ne1eMC0WUVYmHK9rqyue"
+    },
+    "change": {
+      "name": "Face the Mirror | Disturbed, Godsmack",
+      "url": "https://open.spotify.com/playlist/7zzjyKQVaP8US44LFKxlgX"
+    },
+    "today-is-sunday": {
+      "name": "Late for Work (It's Sunday!) | Disturbed, Pantera",
+      "url": "https://open.spotify.com/playlist/5fUueLNABFHc67pG67D0rA"
+    },
+    "faithless-breath": {
+      "name": "Puppets & False Prophets | Pantera, Trivium",
+      "url": "https://open.spotify.com/playlist/0fWyFVChZpRwULvKt4rDbR"
+    },
+    "make-decisions": {
+      "name": "Break Your Chains | Soundgarden, Stone Sour",
+      "url": "https://open.spotify.com/playlist/5wMk8BQZCisA2gUZ1vodHT"
+    },
+    "tears-of-blood": {
+      "name": "Forbidden Love | Pantera, Ghost",
+      "url": "https://open.spotify.com/playlist/7rvVcHJIjQENIVtmEMxoaM"
+    },
+    "back-to-1994": {
+      "name": "Rewind to the 90s | Pearl Jam, Opeth",
+      "url": "https://open.spotify.com/playlist/78bM3EYTQYJgoxIn9ccxB1"
+    },
+    "faceless-demons": {
+      "name": "Silence the Haters | Bullet for My Valentine, Trivium",
+      "url": "https://open.spotify.com/playlist/7IWXEiMHut342wZ1V5vfTI"
+    },
+    "keep-away": {
+      "name": "Hold On Through the Dark | Killswitch Engage, Trivium",
+      "url": "https://open.spotify.com/playlist/09iI4l5XW81lePmZHus4ek"
+    },
+    "silicon-fortress": {
+      "name": "Trapped Behind the Screen | Slipknot, Creed",
+      "url": "https://open.spotify.com/playlist/7AtPMuxRqXwp6Sjgt6yJqf"
+    },
+    "age-of-lies": {
+      "name": "Question Everything | Slipknot, Ghost",
+      "url": "https://open.spotify.com/playlist/4KdSNAW5iCA0B5vtQYN5JY"
+    },
+    "insane-driver": {
+      "name": "Join the Insane Ride | Machine Head, Testament",
+      "url": "https://open.spotify.com/playlist/4xHaxld8tWIPRxI96G0lGb"
+    },
+    "desperate-prayer": {
+      "name": "Last Prayer at 30,000 Feet | Bullet for My Valentine, Killswitch Engage",
+      "url": "https://open.spotify.com/playlist/2ikw0O9wNqE31tnfltshH1"
+    },
+    "ghosts": {
+      "name": "Energy Vampires | Alice in Chains, Breaking Benjamin",
+      "url": "https://open.spotify.com/playlist/3rW4jsBodLsr7nn9O3LMCz"
+    },
+    "imagined-realities": {
+      "name": "Money, Borders & Other Fictions | Disturbed, Dream Theater",
+      "url": "https://open.spotify.com/playlist/6CUgIjfi3STxXS413E4R7m"
+    },
+    "invisible-chains": {
+      "name": "Escape the Control | Killswitch Engage, Trivium",
+      "url": "https://open.spotify.com/playlist/6W7DTsy2ErWnzdDZvQxY8v"
+    },
+    "distant-hearts": {
+      "name": "Miles Apart | Scorpions, Shinedown",
+      "url": "https://open.spotify.com/playlist/0FCqY4B91XoOMhvcBdAyBl"
+    },
+    "the-sun-will-rise": {
+      "name": "Let the Light Back In | Pearl Jam, Stone Temple Pilots",
+      "url": "https://open.spotify.com/playlist/7q0Gu6tddk8TXvP36yEMTr"
+    },
+    "waiting-for-you": {
+      "name": "Never Too Late | Pearl Jam, Scorpions",
+      "url": "https://open.spotify.com/playlist/6njdWMhAc9hV2gbfPnT5mL"
+    }
   }
 }

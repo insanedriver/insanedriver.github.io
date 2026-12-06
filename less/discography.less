@@ -695,6 +695,23 @@
         letter-spacing: 1px;
         text-transform: uppercase;
     }
+    // The playlist link: the platform button laid out as one row, so it stays short in the dossier.
+    .song-playlist-link {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        grid-template-areas: "icon name" "icon sub";
+        justify-items: start;
+        align-items: center;
+        gap: 2px 14px;
+        min-height: 0;
+        margin: 0 0 20px;
+        padding: 12px 18px;
+        text-align: left;
+
+        i { grid-area: icon; font-size: 2.6rem; }
+        .cyber-link-name { grid-area: name; font-size: 1.6rem; letter-spacing: 1px; overflow-wrap: anywhere; }
+        .cyber-link-sub { grid-area: sub; font-size: 1.1rem; letter-spacing: 1px; }
+    }
     .song-similar-list {
         list-style: none;
         margin: 0;

@@ -13,6 +13,13 @@
             <li class="song-genre-tag">{{ genre | escape }}</li>
             {% endfor %}
         </ul>
+        {% if song.seo.playlist %}
+        <a class="cyber-link-btn cyber-link--spotify song-playlist-link" href="{{ song.seo.playlist.url }}" target="_blank" rel="noopener" data-song-playlist data-disc-link="spotify-playlist" data-disc-slug="{{ song.slug }}">
+            <i class="fa fa-spotify" aria-hidden="true"></i>
+            <span class="cyber-link-name">{{ song.seo.playlist.name | escape }}</span>
+            <span class="cyber-link-sub">Playlist · Opens in Spotify</span>
+        </a>
+        {% endif %}
         <ul class="song-similar-list">
             {% for band in song.seo.bands %}
             <li class="song-similar-item">

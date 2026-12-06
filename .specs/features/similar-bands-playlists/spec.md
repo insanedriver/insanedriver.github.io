@@ -139,10 +139,10 @@ Source: `classifier-agent/docs/prd/site-similar-bands-and-playlists.md`, amended
 | SBP-07 | Import | Execute | Implementing |
 | SBP-08 | Song page | Execute | Implementing |
 | SBP-09 | Song page | Execute | Implementing |
-| SBP-10 | Song page | Tasks | Pending |
-| SBP-11 | Song page | Tasks | Pending |
-| SBP-12 | Song page | Tasks | Pending |
-| SBP-13 | Song page | Tasks | Pending |
+| SBP-10 | Song page | Execute | Implementing |
+| SBP-11 | Song page | Execute | Implementing |
+| SBP-12 | Song page | Execute | Implementing |
+| SBP-13 | Song page | Execute | Implementing |
 | SBP-14 | SEO and albums | Execute | Implementing |
 | SBP-15 | SEO and albums | Execute | Implementing |
 | SBP-16 | SEO and albums | Execute | Implementing |
