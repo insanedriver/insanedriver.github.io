@@ -445,28 +445,25 @@ test('BANDSEO-01: buildSongSeo deduplicates genres and builds checked-only keywo
   const dup = buildSongSeo({
     primaryGenre: 'Heavy Metal',
     secondaryGenre: 'Heavy Metal',
-    bands: [{ name: 'Dio', referenceTracks: 'Holy Diver', score: 0.78, justification: 'Soaring vocals.' }],
+    bands: [{ name: 'Dio', genre: 'Heavy Metal', rank: 1, referenceTracks: ['Holy Diver'] }],
   }, 'Faithless Breath');
   assert.deepEqual(dup.genres, ['Heavy Metal']);
   assert.equal(dup.fansOf, 'For fans of Dio');
   assert.equal(dup.keywords, 'Insane Driver, Faithless Breath, Heavy Metal, Dio, bands like Dio');
 });
 
-test('BANDSEO-01/05: build with seoCatalog enriches all 24 songs and aggregates top 4 bands per album', () => {
+test('SBP-08/14: build with seoCatalog gives each song its 4 bands and aggregates the albums', () => {
   const c = catalog({ seoCatalog });
   const ep = song(c, 'endless-path');
-  assert.equal(ep.seo.fansOf, 'For fans of Dream Theater and Metallica');
-  assert.deepEqual(ep.seo.genres, ['Progressive Metal', 'Power Ballad']);
+  assert.equal(ep.seo.fansOf, 'For fans of Black Sabbath, Tool, Sepultura and Gojira');
+  assert.deepEqual(ep.seo.genres, ['Progressive Metal', 'Heavy Metal']);
   assert.ok(!ep.seo.keywords.includes('Symphony X'));
 
-  const aol = song(c, 'age-of-lies');
-  assert.equal(aol.seo.fansOf, 'For fans of Avenged Sevenfold');
-
   const sf = c.releases.find(r => r.slug === 'silicon-fortress');
-  assert.equal(sf.seo.bands.length, 4);
-  assert.equal(sf.seo.bands[0], 'Alter Bridge');
-  assert.ok(sf.seo.fansOf.startsWith('For fans of Alter Bridge, '));
-  assert.ok(sf.seo.genres.includes('Metalcore'));
+  assert.deepEqual(sf.seo.bands, ['As I Lay Dying', 'Trivium', 'Killswitch Engage', 'Slipknot']);
+  assert.equal(sf.seo.fansOf, 'For fans of As I Lay Dying, Trivium, Killswitch Engage and Slipknot');
+  assert.deepEqual(c.releases.find(r => r.slug === 'insane-driver').seo.bands, ['Pantera', 'As I Lay Dying', 'Disturbed', 'Godsmack']);
+  assert.deepEqual(c.releases.find(r => r.slug === 'insane-driver-deluxe').seo.bands, ['Pantera', 'As I Lay Dying', 'Disturbed', 'Godsmack']);
 
   const live = c.releases.find(r => r.slug === 'change-live');
   assert.equal(live.seo, null);

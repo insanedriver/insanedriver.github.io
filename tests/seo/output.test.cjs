@@ -64,18 +64,18 @@ test('SEO-02: redirects, campaign pages and verification files stay out of the s
   }
 });
 
-test('BANDSEO-04/06: built song pages include both summary and checked-only For fans of in meta description and MusicRecording JSON-LD', () => {
+test('BANDSEO-04/06: built song pages include both summary and the top four For fans of in meta description and MusicRecording JSON-LD', () => {
   const html = built('discography/insane-driver/endless-path/index.html');
-  assert.match(html, /<meta name="description" content="Endless Path is the instrumental[^"]+For fans of Dream Theater and Metallica\."/);
-  assert.ok(!html.includes('Symphony X'), 'below-threshold band must not leak into endless-path');
+  assert.match(html, /<meta name="description" content="Endless Path is the instrumental[^"]+For fans of Black Sabbath, Tool, Sepultura and Gojira\."/);
+  assert.ok(!html.includes('Symphony X'), 'fifth-ranked band must not leak into endless-path');
   const ldMatch = html.match(/<script type="application\/ld\+json">\s*(\{[\s\S]*?"@type":\s*"MusicRecording"[\s\S]*?\})\s*<\/script>/);
   assert.ok(ldMatch, 'MusicRecording JSON-LD present');
   const ld = JSON.parse(ldMatch[1]);
-  assert.deepEqual(ld.genre, ['Progressive Metal', 'Power Ballad']);
-  assert.ok(ld.keywords.includes('bands like Dream Theater'));
+  assert.deepEqual(ld.genre, ['Progressive Metal', 'Heavy Metal']);
+  assert.ok(ld.keywords.includes('bands like Black Sabbath'));
   assert.ok(!ld.keywords.includes('Symphony X'));
   assert.ok(ld.description.includes('instrumental'));
-  assert.ok(ld.description.includes('For fans of Dream Theater and Metallica.'));
+  assert.ok(ld.description.includes('For fans of Black Sabbath, Tool, Sepultura and Gojira.'));
 
   for (const songPath of SONGS) {
     const songHtml = built(`${songPath.slice(1)}index.html`);

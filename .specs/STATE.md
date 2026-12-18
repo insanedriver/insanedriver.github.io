@@ -20,11 +20,10 @@
 
 ## Handoff
 
-- **Feature**: desktop-layout (`.specs/features/desktop-layout/spec.md`).
-- **Phase / Task**: All implementation/test tasks committed through `4cdb91a`; T1–T7 complete. Final readiness documents record the green full gate and independent PASS.
-- **Branch**: `fix/desktop-layout-standard`, based on `b0a9d7f`.
-- **Verification**: Normal build passed; final `npm test` exited 0 with 240 unit and all 768 browser cases passed (17.1m browser phase). Independent PASS: 13/13 requirements, 225 selected browser cases, raw SEO audit, 8 byte-matched bundles, 4/4 isolated mutations killed, scratch/real-tree isolation verified. Spec/tasks/state validators passed. Report: `.specs/features/desktop-layout/validation.md`; full gate: `/tmp/desktop-pr-final-all.log`.
-- **Known failures / diagnostics**: No failures remain in the final full gate. Prior source/test issues and loader sampling races were fixed; loader production deadlines are unchanged. Earlier diagnostic logs under `/tmp/desktop-pr-diagnostic-{1,2,3}.log` are historical and superseded by the final green result.
-- **PR**: [#56 — fix(layout): standardize desktop frames and media sizing](https://github.com/insanedriver/insanedriver.github.io/pull/56), opened against `master`; branch published as `origin/fix/desktop-layout-standard`.
-- **Next step**: Review PR #56 and merge when approved. The reviewed base is `b0a9d7f`; all implementation, tests and readiness validation are complete. No merge or production deployment was requested or performed.
-- **Uncommitted files outside feature scope**: Preserve the pre-existing `.specs/LESSONS.md`, `.specs/lessons.json`, tool/skill directories and `skills-lock.json` changes; do not include them in layout commits.
+- **Feature**: similar-bands-playlists (`.specs/features/similar-bands-playlists/spec.md`).
+- **Phase / Task**: Done. All 18 requirements verified; report in `validation.md` (PASS).
+- **Branch**: `feat/similar-bands-playlists`, from `master` at `0548907`. Commits `6de1e62`, `7eabeac`, `4a8fcaf`, `910ab01`. Not pushed.
+- **Verification**: 382 unit tests pass in a clean worktree; 871 of 872 browser tests pass, the failure is the flaky `tests/home/navbar-style.e2e.cjs` HOME-37.
+- **Known failures / diagnostics**: in the author's working tree the untracked tool folders (`.devin/`, `.claude/`, ...) are built into pages, which fails the sitemap unit tests and `tests/seo/head.e2e.cjs`. Clean checkouts are green.
+- **Next step**: push and open the pull request on the user's go-ahead. To refresh the data after the classifier changes, run `node scripts/import-seo-catalog.cjs`.
+- **Uncommitted files outside feature scope**: preserve `.specs/LESSONS.md`, `.specs/lessons.json`, the tool and skill directories and `skills-lock.json`.
